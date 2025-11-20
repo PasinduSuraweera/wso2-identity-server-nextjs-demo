@@ -15,20 +15,20 @@
 
 ---
 
-## 🏆 Project Overview
+## Project Overview
 
 This project demonstrates **enterprise-grade Identity and Access Management (IAM)** using WSO2 Identity Server 7.2.0 integrated with a modern Next.js 14 application. It showcases secure authentication flows, role-based access control (RBAC), and user profile management in a real-world scenario.
 
-### 🎯 Key Achievements
+### Key Achievements
 
-- ✅ **Secure Authentication**: OIDC Authorization Code flow with PKCE
-- ✅ **Role-Based Access Control**: Granular permission management (Admin vs. User)
-- ✅ **Modern Frontend**: Next.js 14 App Router with Tailwind CSS
-- ✅ **Federated Logout**: Secure session termination across App and IdP
-- ✅ **User Profile Management**: Real-time attribute mapping (Email, Groups)
-- ✅ **Developer Experience**: Custom sign-in UI and protected routes
+- **Secure Authentication**: OIDC Authorization Code flow with PKCE
+- **Role-Based Access Control**: Granular permission management (Admin vs. User)
+- **Modern Frontend**: Next.js 14 App Router with Tailwind CSS
+- **Federated Logout**: Secure session termination across App and IdP
+- **User Profile Management**: Real-time attribute mapping (Email, Groups)
+- **Developer Experience**: Custom sign-in UI and protected routes
 
-## 🏗️ Architecture
+## Architecture
 
 ```mermaid
 graph LR
@@ -44,7 +44,7 @@ graph LR
     style C fill:#f60,stroke:#333,stroke-width:2px,color:#fff
 ```
 
-### 📊 System Components
+### System Components
 
 | Component | Technology | Purpose | Security |
 |-----------|------------|---------|----------|
@@ -54,7 +54,7 @@ graph LR
 | **Styling** | Tailwind CSS | Responsive UI Design | - |
 | **Infrastructure** | Docker Compose | Container Orchestration | Isolated Network |
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Prerequisites
 - Node.js 18+
@@ -83,31 +83,31 @@ npm run dev
 
 ### Expected Output
 ```bash
-✅ Infrastructure: WSO2 IS running on https://localhost:9443
-✅ Application: Next.js running on http://localhost:3000
-✅ Authentication: OIDC Login successful
-✅ RBAC: Admin/User roles correctly identified
+Infrastructure: WSO2 IS running on https://localhost:9443
+Application: Next.js running on http://localhost:3000
+Authentication: OIDC Login successful
+RBAC: Admin/User roles correctly identified
 ```
 
-## ⚡ Features
+## Features
 
-### 🔐 Enterprise Security
+### Enterprise Security
 - **OIDC with PKCE**: Prevents authorization code interception attacks.
 - **Secure Session Management**: HttpOnly cookies and server-side session validation.
 - **Federated Logout**: Ensures users are logged out from both the app and the Identity Server.
 - **Protected Routes**: Middleware-based route protection for sensitive pages.
 
-### 👥 Role-Based Access Control (RBAC)
+### Role-Based Access Control (RBAC)
 - **Dynamic Role Mapping**: Maps WSO2 IS roles (groups) to application permissions.
 - **Conditional UI**: Dashboard adapts based on user roles (e.g., Admin vs. Standard User).
 - **Access Guards**: Prevents unauthorized access to admin-only features.
 
-### 🎨 Modern User Experience
+### Modern User Experience
 - **Custom Sign-In Page**: Branded login experience replacing default templates.
 - **Responsive Dashboard**: Beautiful UI with profile cards and status indicators.
 - **Real-time Feedback**: Visual indicators for authentication status and role access.
 
-## 🔄 Complete Workflow Demonstration
+## Complete Workflow Demonstration
 
 ### 1. Infrastructure Setup
 
@@ -150,7 +150,7 @@ npm run dev
 **Step 11: User Dashboard** - RBAC in action (Blue Box)
 ![User Dashboard](screenshots/(10)User%20dashboard.png)
 
-## 📚 Documentation
+## Documentation
 
 | Document | Description |
 |----------|-------------|
@@ -158,7 +158,7 @@ npm run dev
 | [Architecture](docs/architecture.md) | Deep dive into the OIDC integration pattern |
 | [RBAC Guide](docs/rbac-guide.md) | How to configure roles and permissions |
 
-## 🛠️ Technology Stack
+## Technology Stack
 
 ### Frontend
 - **Framework**: Next.js 14 (App Router)
@@ -176,7 +176,7 @@ npm run dev
 - **Scripting**: PowerShell / Bash
 - **Version Control**: Git
 
-## 🎯 Real-World Applications
+## Real-World Applications
 
 This architecture pattern is used by enterprises for:
 
@@ -185,20 +185,20 @@ This architecture pattern is used by enterprises for:
 - **SaaS Applications**: Multi-tenant identity management.
 - **Government Services**: Secure citizen identity verification.
 
-## 🏆 Professional Skills Demonstrated
+## Professional Skills Demonstrated
 
 ### Technical Competencies
-- ✅ **IAM Implementation**: OIDC/OAuth2 configuration and best practices.
-- ✅ **Full-Stack Development**: Next.js + TypeScript integration.
-- ✅ **Security Engineering**: PKCE, Session Management, RBAC.
-- ✅ **DevOps**: Docker orchestration and environment setup.
+- **IAM Implementation**: OIDC/OAuth2 configuration and best practices.
+- **Full-Stack Development**: Next.js + TypeScript integration.
+- **Security Engineering**: PKCE, Session Management, RBAC.
+- **DevOps**: Docker orchestration and environment setup.
 
 ### Soft Skills
-- ✅ **Documentation**: Clear, professional technical writing.
-- ✅ **User Experience**: Designing intuitive and secure flows.
-- ✅ **Problem Solving**: Debugging auth flows and attribute mapping.
+- **Documentation**: Clear, professional technical writing.
+- **User Experience**: Designing intuitive and secure flows.
+- **Problem Solving**: Debugging auth flows and attribute mapping.
 
-## 🤝 Contributing
+## Contributing
 
 This project serves as a learning resource for WSO2 Identity Server. Feel free to:
 
@@ -207,11 +207,11 @@ This project serves as a learning resource for WSO2 Identity Server. Feel free t
 3. **Improve documentation**
 4. **Submit issues**
 
-## 📄 License
+## License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-## 🙋‍♂️ Author
+## Author
 
 **Pasindu Suraweera**
 - LinkedIn: [linkedin.com/in/pasindu-suraweera](https://linkedin.com/in/pasindu-suraweera-03s)
