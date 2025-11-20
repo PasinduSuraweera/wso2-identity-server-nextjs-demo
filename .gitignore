@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+
+# Next.js
+.next/
+out/
+build/
+
+# Environment Variables
+.env
+.env.local
+.env.*.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# OS Generated Files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Project Specific
+# Ignore the data directory where we mapped Docker volumes
+data/
+postgres_data/
+
+# WSO2 specific (if any temp files are generated in the mapped config folders, though unlikely for this setup)
+identity-server/repository/logs/
+identity-server/repository/data/

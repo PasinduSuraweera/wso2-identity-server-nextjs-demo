@@ -1,0 +1,39 @@
+version: '3.9'
+
+services:
+  wso2is:
+    image: wso2/wso2is:7.2.0
+    container_name: wso2is
+    healthcheck:
+      test: ["CMD", "nc", "-z", "localhost", "9443"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    ports:
+      - "9443:9443"
+    environment:
+      - WSO2_SERVER_PROFILE=default
+    depends_on:
+      - postgres
+    networks:
+      - identity-network
+    volumes:
+      - ./identity-server/configs:/home/wso2carbon/wso2is/repository/conf/deployment.toml
+
+  postgres:
+    image: postgres:15-alpine
+    container_name: wso2-postgres
+    environment:
+      - POSTGRES_USER=wso2carbon
+      - POSTGRES_PASSWORD=wso2carbon
+      - POSTGRES_DB=wso2is
+    ports:
+      - "5432:5432"
+    networks:
+      - identity-network
+    volumes:
+      - ./data/postgres:/var/lib/postgresql/data
+
+networks:
+  identity-network:
+    driver: bridge
